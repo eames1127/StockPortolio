@@ -106,6 +106,38 @@ Node.js and does not need a separate build step. Deploy the frontend and API
 as separate services, or host them on the same machine with a web server that
 serves the frontend and proxies `/api` requests to the API.
 
+#### Quick option: build a deploy bundle
+
+From the project root, run:
+
+```bash
+npm run package
+```
+
+This installs the client's dependencies, builds the frontend and copies
+everything the server needs into `stockPortfolio/`:
+
+```text
+stockPortfolio/
+  package.json
+  package-lock.json
+  .env              (if present)
+  server/
+  data/
+    performance.js
+    portfolio.json
+  public/           (the built frontend from client/dist/)
+```
+
+Copy that folder to the server, point the web server's document root at
+`public/`, then follow [Start the API](#start-the-api) and
+[Configure web-server routing](#configure-web-server-routing). The bundle
+contains `data/portfolio.json` and `.env`, so transfer it securely (for
+example over SFTP) and delete old copies. It is git-ignored and is replaced
+each time you run the command.
+
+The steps below do the same thing by hand.
+
 #### Build the frontend
 
 From the project root, install dependencies and create the production build:

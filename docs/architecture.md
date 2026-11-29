@@ -82,4 +82,4 @@ The app's main promise is that the portfolio's size is never revealed. The serve
 
 ## Deployment
 
-Only the client is built (`npm run build` → `client/dist/`). The API runs as plain Node and doesn't serve the front end; a web server serves `client/dist/` and proxies `/api/` to it. See the README's "Build and Deploy for Production" section for the steps.
+Only the client is built (`npm run build` → `client/dist/`). The API runs as plain Node and doesn't serve the front end; a web server serves `client/dist/` and proxies `/api/` to it. See the README's "Build and Deploy for Production" section for the steps. `npm run package` (`scripts/package.js`) builds the client and gathers the API files, `portfolio.json`, `.env` and the built client (as `public/`) into a git-ignored `stockPortfolio/` folder.

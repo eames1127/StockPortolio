@@ -11,7 +11,7 @@ const globals = require('globals');
 module.exports = [
 	{
 		// .claude/ holds agent worktrees: other branches' checkouts, not this one's code.
-		ignores: ['**/node_modules/', 'client/dist/', 'coverage/', '.claude/'],
+		ignores: ['**/node_modules/', 'client/dist/', 'coverage/', '.claude/', 'stockPortfolio/'],
 	},
 	js.configs.recommended,
 	...vue.configs['flat/recommended'],
@@ -22,7 +22,7 @@ module.exports = [
 		},
 	},
 	{
-		files: ['server/**/*.js', 'data/**/*.js', 'tests/**/*.js', '*.config.js'],
+		files: ['server/**/*.js', 'data/**/*.js', 'tests/**/*.js', 'scripts/**/*.js', '*.config.js'],
 		languageOptions: {
 			sourceType: 'commonjs',
 			globals: globals.node,
