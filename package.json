@@ -25,6 +25,7 @@
     "server": "nodemon server/index.js",
     "client": "cd client && npm run dev",
     "build": "cd client && npm run build",
+    "package": "node scripts/package.js",
     "install-all": "npm install && cd client && npm install",
     "test": "jest tests/",
     "test:server": "jest tests/",
