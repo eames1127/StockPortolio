@@ -10,14 +10,14 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "concurrently": "^10.0.7",
-    "eslint": "^10.15.0",
-    "eslint-config-prettier": "^10.1.8",
-    "eslint-plugin-vue": "^10.12.1",
-    "globals": "^17.14.0",
+    "concurrently": "^10.1.0",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
+    "eslint-plugin-vue": "^10.13.0",
+    "globals": "^17.15.0",
     "jest": "^30.5.2",
     "nodemon": "^3.1.14",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "supertest": "^7.3.2"
   },
   "scripts": {
