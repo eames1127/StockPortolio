@@ -19,6 +19,9 @@ dist/
 build/
 client/dist/
 
+# Deploy bundle from npm run package (contains portfolio.json and .env)
+stockPortfolio/
+
 # IDE files
 .vscode/
 .idea/
