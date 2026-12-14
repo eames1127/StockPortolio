@@ -14,6 +14,7 @@ Before working, read:
 - `npm test`: server tests (Jest)
 - `npm run test:client`: client tests (Vitest)
 - `npm run build`: production build of the client
+- `npm run package`: build the client and gather a deploy bundle in `stockPortfolio/` (git-ignored; contains private data)
 - `npm run lint`: ESLint and Prettier checks (CI runs this too)
 - `npm run format`: format JS, Vue and CSS with Prettier
 
